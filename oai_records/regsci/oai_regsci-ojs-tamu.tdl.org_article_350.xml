@@ -1,0 +1,37 @@
+<?xml version='1.0' encoding='utf-8'?>
+<record xmlns="http://www.openarchives.org/OAI/2.0/" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+			<header>
+				<identifier>oai:regsci-ojs-tamu.tdl.org:article/350</identifier>
+				<datestamp>2026-11-12T17:09:05Z</datestamp>
+				<setSpec>regsci:SA</setSpec>
+			</header>
+			<metadata>
+<oai_dc:dc xmlns:oai_dc="http://www.openarchives.org/OAI/2.0/oai_dc/" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.openarchives.org/OAI/2.0/oai_dc/  http://www.openarchives.org/OAI/2.0/oai_dc.xsd">
+	<dc:title xml:lang="en">Case Studies in the Molecular Characterization of Genome-Edited Soybean and Tomato</dc:title>
+	<dc:creator xml:lang="en">Lee, Tae-Jin</dc:creator>
+	<dc:creator xml:lang="en">Nagarajan, Vinay</dc:creator>
+	<dc:creator xml:lang="en">Bartaula, Radhika</dc:creator>
+	<dc:subject xml:lang="en">genome editing, molecular characterization, next generation sequencing, whole genome sequencing, CRISPR-Cas12a, in silico prediction, off-target assessment, targeted sequencing, vector sequence detection, regulatory assessment, product deregulation </dc:subject>
+	<dc:subject xml:lang="en">genome editing, molecular characterization, next generation sequencing, whole genome sequencing, CRISPR-Cas12a, in silico prediction, off-target assessment, targeted sequencing, vector sequence detection, regulatory assessment, product deregulation</dc:subject>
+	<dc:subject xml:lang="en">soybean and tomato</dc:subject>
+	<dc:description xml:lang="en">Genome editing (GE) technologies such as CRISPR-Cas systems enable one or a few precise, targeted genetic modifications to achieve specific beneficial outcomes, compared with the disparate, numerous, untracked, and random genetic modifications that arise through conventional breeding.  While most GE products are fundamentally similar to conventionally bred varieties, thorough molecular characterization may still be required to support regulatory submissions in countries that mandate such assessments.  Using two Syngenta GE lines – E001SYFT soybean and E001TMFM tomato – we evaluated how Illumina® short-read whole genome sequencing (WGS) can address molecular endpoints that might be relevant for product deregulation in some jurisdictions, while highlighting fit-for-purpose alternatives where appropriate. 
+WGS of GE products was used to effectively address three endpoints that may be requested by regulatory agencies: (1) Target gene edit characterization confirmed precise edits identical to those verified by other methods such as PCR followed by Sanger sequencing; (2) Empirical evaluation of off-target sites confirmed the absence of modifications at predicted sites demonstrating the high specificity of the CRISPR-Cas12a system and supporting the conclusion that in silico analysis is sufficient to assess this endpoint; (3) Assessment of no exogenous DNA edited line (NEDEL) status, which confirms the absence of transformation vector sequences. Alternatively, NEDEL status may be confirmed via high resolution targeted sequencing using hybridization capture followed by Next Generation Sequencing .  The high-resolution data generated through Illumina® short-read WGS provides a robust analytical path to satisfy product characterization needs when such requirements are established.  Therefore, when dictated by existing regulations, we advocate for promoting efficient, science-based approaches to product deregulation that focus on targeted, endpoint-specific data analyses.  While WGS offers a comprehensive analytical option, these endpoints can also be effectively addressed through various fit-for-purpose and targeted molecular techniques. </dc:description>
+	<dc:publisher xml:lang="en">Office of the Texas State Chemist</dc:publisher>
+	<dc:date>2026-11-12</dc:date>
+	<dc:type>info:eu-repo/semantics/article</dc:type>
+	<dc:type>info:eu-repo/semantics/publishedVersion</dc:type>
+	<dc:format>application/pdf</dc:format>
+	<dc:format>application/pdf</dc:format>
+	<dc:identifier>https://regsci-ojs-tamu.tdl.org/regsci/article/view/350</dc:identifier>
+	<dc:identifier>10.21423/JRS.REGSCI.141350</dc:identifier>
+	<dc:source xml:lang="en">Journal of Regulatory Science; Vol. 14 No. 1 (2026)</dc:source>
+	<dc:source>2377-3537</dc:source>
+	<dc:language>en</dc:language>
+	<dc:relation>https://regsci-ojs-tamu.tdl.org/regsci/article/view/350/360</dc:relation>
+	<dc:relation>https://regsci-ojs-tamu.tdl.org/regsci/article/view/350/361</dc:relation>
+	<dc:rights xml:lang="en">Copyright (c) 2026 Tae-Jin Lee, Nagarajan Vinay, Bartaula Radhika</dc:rights>
+	<dc:rights xml:lang="en">https://creativecommons.org/licenses/by-nc/4.0</dc:rights>
+</oai_dc:dc>
+			</metadata>
+		</record>
+	
