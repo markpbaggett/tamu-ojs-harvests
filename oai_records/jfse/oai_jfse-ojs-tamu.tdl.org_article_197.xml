@@ -1,0 +1,32 @@
+<?xml version='1.0' encoding='utf-8'?>
+<record xmlns="http://www.openarchives.org/OAI/2.0/" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+			<header>
+				<identifier>oai:jfse-ojs-tamu.tdl.org:article/197</identifier>
+				<datestamp>2026-11-30T20:21:16Z</datestamp>
+				<setSpec>jfse:CLAB</setSpec>
+			</header>
+			<metadata>
+<oai_dc:dc xmlns:oai_dc="http://www.openarchives.org/OAI/2.0/oai_dc/" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.openarchives.org/OAI/2.0/oai_dc/  http://www.openarchives.org/OAI/2.0/oai_dc.xsd">
+	<dc:title xml:lang="en">A Safer, Greener, Low-Cost Passive Headspace Enrichment Experiment for Teaching Ignitable Liquid Residue Analysis by GC–MS</dc:title>
+	<dc:creator xml:lang="en">Schwartz, Keith D.</dc:creator>
+	<dc:creator xml:lang="en">Kimberly, Simon E.</dc:creator>
+	<dc:subject xml:lang="en">Fire Debris Analysis</dc:subject>
+	<dc:subject xml:lang="en">Passive Headspace Enrichment</dc:subject>
+	<dc:subject xml:lang="en">GC-MS</dc:subject>
+	<dc:description xml:lang="en">The purpose of this laboratory experiment was to introduce undergraduate students to forensic fire-debris analysis, gas chromatography–mass spectrometry (GC–MS), and the characterization of individual hydrocarbon compounds within complex mixtures. Passive headspace enrichment (PHS) is a widely used technique for recovering ignitable liquid residues from fire debris; however, implementation of traditional PHS methods in undergraduate laboratories can be limited by the cost of commercially available activated carbon strips, hazardous extraction solvents such as carbon disulfide, and extended enrichment times. To provide a low-cost, safer approach suitable for undergraduate instruction, students prepared simulated fire-debris samples containing gasoline, kerosene, or diesel fuel and performed PHS enrichment using activated carbon pouches constructed from coffee filters and activated carbon powder. Samples were enriched for 1 h at 60 °C, and the adsorbed compounds were extracted with ethyl acetate prior to GC–MS analysis. The resulting extracts retained recognizable chromatographic profiles characteristic of the corresponding fuel standards. Students compared retention times and mass spectral fragmentation patterns and used molecular ions, the Rule of 13, and the index of hydrogen deficiency to propose molecular formulas and possible structures for selected fuel components. Within this context-based learning laboratory, students followed a workflow that simulated the examination of evidence in a forensic laboratory while integrating concepts from organic, analytical, and instrumental chemistry.</dc:description>
+	<dc:publisher xml:lang="en">The Council of Forensic Science Education</dc:publisher>
+	<dc:date>2026-11-30</dc:date>
+	<dc:type>info:eu-repo/semantics/article</dc:type>
+	<dc:type>info:eu-repo/semantics/publishedVersion</dc:type>
+	<dc:format>application/pdf</dc:format>
+	<dc:identifier>https://jfse-ojs-tamu.tdl.org/jfse/article/view/197</dc:identifier>
+	<dc:source xml:lang="en">The Journal of Forensic Science Education; Vol. 8 No. 2 (2026): Journal of Forensic Science Education</dc:source>
+	<dc:source>2641-8533</dc:source>
+	<dc:language>en</dc:language>
+	<dc:relation>https://jfse-ojs-tamu.tdl.org/jfse/article/view/197/140</dc:relation>
+	<dc:rights xml:lang="en">Copyright (c) 2026 Keith D. Schwartz, Simon E. Kimberly</dc:rights>
+	<dc:rights xml:lang="en">https://creativecommons.org/licenses/by-sa/4.0</dc:rights>
+</oai_dc:dc>
+			</metadata>
+		</record>
+		
